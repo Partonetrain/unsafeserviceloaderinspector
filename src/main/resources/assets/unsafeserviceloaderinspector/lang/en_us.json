@@ -1,0 +1,9 @@
+{
+  "unsafeserviceloaderinspector.configuration.title": "UnsafeServiceLoaderInspector Configs",
+  "unsafeserviceloaderinspector.configuration.section.unsafeserviceloaderinspector.common.toml": "UnsafeServiceLoaderInspector Configs",
+  "unsafeserviceloaderinspector.configuration.section.unsafeserviceloaderinspector.common.toml.title": "UnsafeServiceLoaderInspector Configs",
+  "unsafeserviceloaderinspector.configuration.items": "Item List",
+  "unsafeserviceloaderinspector.configuration.logDirtBlock": "Log Dirt Block",
+  "unsafeserviceloaderinspector.configuration.magicNumberIntroduction": "Magic Number Text",
+  "unsafeserviceloaderinspector.configuration.magicNumber": "Magic Number"
+}
