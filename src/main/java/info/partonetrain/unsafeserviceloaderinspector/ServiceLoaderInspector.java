@@ -92,7 +92,7 @@ public class ServiceLoaderInspector extends ClassVisitor {
                     String ownerFqcn = owner.replace('/', '.');
 
                     System.out.println(
-                            "[ServiceLoaderInspector] Unsafe ServiceLoader usage detected!!!\n" +
+                            "[ServiceLoaderInspector] Single-arg ServiceLoader#load call detected!!!\n" +
                                     "  Mod/JAR: " + sourceJar + "\n" +
                                     "  Class: " + fqcn + "\n" +
                                     "  Source: " + (sourceFile != null ? sourceFile : "Unknown") + "\n" +
